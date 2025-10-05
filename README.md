@@ -1,0 +1,1 @@
+This is a simple code whisperer app for explaining code snippets.
